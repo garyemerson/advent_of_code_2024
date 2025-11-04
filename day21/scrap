@@ -1,0 +1,51 @@
+scrap
+
++---+---+---+
+| 7 | 8 | 9 |
++---+---+---+
+| 4 | 5 | 6 |
++---+---+---+
+| 1 | 2 | 3 |
++---+---+---+
+    | 0 | A |
+    +---+---+
+
+    +---+---+
+    | ^ | A |
++---+---+---+
+| < | v | > |
++---+---+---+
+
+actual:
+379A
+
+^   A   ^   ^  <    <  A     >   >  A   v    v  v  A 
+<A  >A  <A  A  v<A  A  >>^A  vA  A  ^A  v<A  A  A  >^A  
+
+<     A     >   A   <     A     A  v    <   A     A  >   >  ^    A   v
+v<<A  >>^A  vA  ^A  v<<A  >>^A  A  v<A  <A  >>^A  A  vA  A  ^<A  >A  v<A  
+A    A  ^   A   v    <   A     A  A  >   ^    A
+>^A  A  <A  >A  v<A  <A  >>^A  A  A  vA  ^<A  >A  
+
+v<<A>>^AvA^Av<<A>>^AAv<A<A>>^AAvAA^<A>Av<A>^AA<A>Av<A<A>>^AAAvA^<A>A
+<v<A>>^AvA^A<vA<AA>>^AAvA<^A>AAvA^A<vA>^AA<A>A<v<A>A>^AAAvA<^A>A
+
+answer:
+379A: <v<A>>^AvA^A<vA<AA>>^AAvA<^A>AAvA^A<vA>^AA<A>A<v<A>A>^AAAvA<^A>A
+
+<v<A  >>^A  vA  ^A  <vA  <A  A  >>^A  A  vA  <^A  >A  A  vA  ^A  <vA  >^A  A  <A  >A  <v<A  >A  >^A  A  A  vA  <^A  >A  
+
+
+                                        31          39
+                                        v           v
+v<<A >>^A vA ^A v<<A >>^A A v<A <A >>^A A vA A ^<A >A v<A >^A A <A >A v<A...
+   <    A  >  A    <    A A   v  <    A A  > >   ^  A
+        ^     A         ^ ^           < <           A
+39
+
+                                          31    35
+                                          v     v
+<v<A >>^A vA ^A <vA <A A >>^A A vA <^A >A A vA ^A <vA >^A A <A >A <v<A...
+   <    A  >  A   v  < <    A A  >   ^  A A  >  A
+        ^     A             < <         ^ ^     A
+35

@@ -1,0 +1,41 @@
+Register A: 44348299
+Register B: 0
+Register C: 0
+
+Program: 2,4,1,5,7,5,1,6,0,3,4,2,5,5,3,0
+
+notes:
+bst:4(A)  bxl:5  cdv:5(B)  bxl:6  adv:3  bxc  out:5(B)  jnz:5
+
+a0 = ?
+a1 = a0
+a2 = a1
+a3 = a2
+a4 = a3
+a5 = a4 // 8 (same as right shift 3)
+a6 = a5
+
+b0 = 0
+b1 = a0 % 8
+b2 = b1 ^ 5
+b3 = b2
+b4 = b3 ^ 6
+b5 = b4
+b6 = b5 ^ c5
+
+c0 = 0
+c1 = c0
+c2 = c1
+c3 = a2 // 2**b2
+c4 = c3
+c5 = c4
+c6 = c5
+
+
+b6 = a0 % 8 ^ 5 ^ 6 ^ c5
+c5 = a0 // 2**b2
+c5 = a0 // 2**(b1 ^ 5)
+c5 = a0 // 2**((a0 % 8) ^ 5)
+
+b6 = a0 % 8 ^ 5 ^ 6 ^ (a0 // 2**(a0 % 8 ^ 5))
+b6 = a0 % 8 ^ 5 ^ 6 ^ (a0 >> (a0 % 8 ^ 5))
